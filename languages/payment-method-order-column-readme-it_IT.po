@@ -87,6 +87,12 @@ msgstr "Filtra l'elenco ordini per metodo di pagamento."
 msgid "The settings page: customize the icon of each payment method"
 msgstr "La pagina delle impostazioni: personalizza l'icona di ogni metodo di pagamento."
 
+msgid "Completed the Italian translation (missing strings added)."
+msgstr "Completata la traduzione italiana (aggiunte le stringhe mancanti)."
+
+msgid "Fixed links and name of the Pause Sales on Woo plugin in the readme."
+msgstr "Corretti link e nome del plugin Pause Sales on Woo nel readme."
+
 msgid "Version bump."
 msgstr "Aggiornamento di versione."
 
@@ -137,6 +143,9 @@ msgstr "Sistema di traduzione."
 
 msgid "Code refactoring"
 msgstr "Refactoring del codice."
+
+msgid "Translation and readme fixes."
+msgstr "Correzioni a traduzione e readme."
 
 msgid "Maintenance release."
 msgstr "Versione di manutenzione."

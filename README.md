@@ -130,6 +130,10 @@ Per supporto e segnalazioni:
 
 ## Changelog
 
+### 3.1.2 (2026-12-03)
+- 🌐 Traduzione italiana completata (stringhe mancanti)
+- 📝 Corretti link e nome di Pause Sales on Woo nel readme
+
 ### 3.1.1 (2026-11-26)
 - 🔖 Bump di versione
 

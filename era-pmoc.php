@@ -3,7 +3,7 @@
  * Plugin Name:       Payment Method Order Column
  * Plugin URI:        https://www.eraclito.it/applicazioni-web/poste-delivery-business-integrazione-woocommerce/
  * Description:       Adds a payment method column to the WooCommerce orders list, with filtering and sorting.
- * Version:           3.1.1
+ * Version:           3.1.2
  * Author:            Eraclito - Alessio Rosi
  * Author URI:        https://www.eraclito.it
  * License:           GPL2
@@ -24,7 +24,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Define plugin constants.
-define( 'ERPMOC_VERSION', '3.1.1' );
+define( 'ERPMOC_VERSION', '3.1.2' );
 define( 'ERPMOC_PLUGIN_FILE', __FILE__ );
 define( 'ERPMOC_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ERPMOC_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
