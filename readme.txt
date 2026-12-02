@@ -26,7 +26,7 @@ Requires WooCommerce 4.0 or higher. Tested with WooCommerce 11.3.1.
 
 = More plugins by Eraclito =
 
-* [Pause Sales for WooCommerce](https://wordpress.org/plugins/eraclito-woo-pause-sales/) - pause WooCommerce sales and show a custom banner message to your customers.
+* [Pause Sales on Woo](https://wordpress.org/plugins/pause-sales-on-woo/) - pause WooCommerce sales and show a custom banner message to your customers.
 * [Eraclito Limit Product Quantity](https://wordpress.org/plugins/eraclito-limit-product-quantity/) - limit the maximum quantity of a product that can be purchased per order and warn customers when the limit is reached.
 * [Woocommerce Poste Delivery Business PRO](https://www.eraclito.it/woocommerce-poste-delivery-business/) - integrate Poste Italiane Delivery Business shipping and tracking into WooCommerce.
 

@@ -45,8 +45,8 @@ msgstr "Richiede WooCommerce 4.0 o superiore. Testato con WooCommerce 11.3.1."
 msgid "More plugins by Eraclito"
 msgstr "Altri plugin di Eraclito"
 
-msgid "[Pause Sales for WooCommerce](https://wordpress.org/plugins/eraclito-woo-pause-sales/) - pause WooCommerce sales and show a custom banner message to your customers."
-msgstr "[Pause Sales for WooCommerce](https://it.wordpress.org/plugins/eraclito-woo-pause-sales/) - metti in pausa le vendite di WooCommerce e mostra ai clienti un banner con un messaggio personalizzato."
+msgid "[Pause Sales on Woo](https://wordpress.org/plugins/pause-sales-on-woo/) - pause WooCommerce sales and show a custom banner message to your customers."
+msgstr "[Pause Sales on Woo](https://it.wordpress.org/plugins/pause-sales-on-woo/) - metti in pausa le vendite di WooCommerce e mostra ai clienti un banner con un messaggio personalizzato."
 
 msgid "[Eraclito Limit Product Quantity](https://wordpress.org/plugins/eraclito-limit-product-quantity/) - limit the maximum quantity of a product that can be purchased per order and warn customers when the limit is reached."
 msgstr "[Eraclito Limit Product Quantity](https://it.wordpress.org/plugins/eraclito-limit-product-quantity/) - limita la quantità massima di un prodotto acquistabile per ordine e avvisa i clienti quando il limite viene raggiunto."
