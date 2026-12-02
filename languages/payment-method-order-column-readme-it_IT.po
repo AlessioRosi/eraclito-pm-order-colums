@@ -1,0 +1,148 @@
+# Italian translation of the readme of Payment Method Order Column.
+msgid ""
+msgstr ""
+"Project-Id-Version: Payment Method Order Column 3.1.1 (readme)\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/payment-method-order-column\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: Alessio Rosi <info@eraclito.it>\n"
+"Language-Team: Italian\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Adds a payment method column to the WooCommerce orders list, with a filter and sorting by payment method."
+msgstr "Aggiunge all'elenco ordini di WooCommerce una colonna con il metodo di pagamento, con filtro e ordinamento per metodo di pagamento."
+
+msgid "Payment Method Order Column adds a column to the WooCommerce orders list in the admin interface, showing an icon for the payment method used in each order. You can filter and sort orders by payment method."
+msgstr "Payment Method Order Column aggiunge una colonna all'elenco ordini di WooCommerce nell'area amministrativa, con l'icona del metodo di pagamento usato in ogni ordine. Puoi filtrare e ordinare gli ordini per metodo di pagamento."
+
+msgid "**Features**"
+msgstr "**Funzionalità**"
+
+msgid "Payment method column in the orders list, with a tooltip showing the method name"
+msgstr "Colonna del metodo di pagamento nell'elenco ordini, con un tooltip che mostra il nome del metodo."
+
+msgid "Dropdown filter by payment method"
+msgstr "Filtro con menu a discesa per metodo di pagamento."
+
+msgid "Sortable column"
+msgstr "Colonna ordinabile."
+
+msgid "Customizable icons for each payment method (WooCommerce > Payment Column)"
+msgstr "Icone personalizzabili per ogni metodo di pagamento (WooCommerce > Colonna pagamento)."
+
+msgid "Compatible with High-Performance Order Storage (HPOS) and legacy order storage"
+msgstr "Compatibile con High-Performance Order Storage (HPOS) e con l'archiviazione ordini legacy."
+
+msgid "English interface, Italian translation included"
+msgstr "Interfaccia in inglese, traduzione italiana inclusa."
+
+msgid "Requires WooCommerce 4.0 or higher. Tested with WooCommerce 11.3.1."
+msgstr "Richiede WooCommerce 4.0 o superiore. Testato con WooCommerce 11.3.1."
+
+msgid "More plugins by Eraclito"
+msgstr "Altri plugin di Eraclito"
+
+msgid "[Pause Sales for WooCommerce](https://wordpress.org/plugins/eraclito-woo-pause-sales/) - pause WooCommerce sales and show a custom banner message to your customers."
+msgstr "[Pause Sales for WooCommerce](https://it.wordpress.org/plugins/eraclito-woo-pause-sales/) - metti in pausa le vendite di WooCommerce e mostra ai clienti un banner con un messaggio personalizzato."
+
+msgid "[Eraclito Limit Product Quantity](https://wordpress.org/plugins/eraclito-limit-product-quantity/) - limit the maximum quantity of a product that can be purchased per order and warn customers when the limit is reached."
+msgstr "[Eraclito Limit Product Quantity](https://it.wordpress.org/plugins/eraclito-limit-product-quantity/) - limita la quantità massima di un prodotto acquistabile per ordine e avvisa i clienti quando il limite viene raggiunto."
+
+msgid "[Woocommerce Poste Delivery Business PRO](https://www.eraclito.it/woocommerce-poste-delivery-business/) - integrate Poste Italiane Delivery Business shipping and tracking into WooCommerce."
+msgstr "[Woocommerce Poste Delivery Business PRO](https://www.eraclito.it/woocommerce-poste-delivery-business/) - integra la spedizione e il tracciamento di Poste Italiane Delivery Business in WooCommerce."
+
+msgid "Install the plugin from the WordPress plugin directory, or upload the plugin folder to `/wp-content/plugins/`."
+msgstr "Installa il plugin dalla directory dei plugin di WordPress, oppure carica la cartella del plugin in `/wp-content/plugins/`."
+
+msgid "Activate the plugin from the Plugins menu."
+msgstr "Attiva il plugin dal menu Plugin."
+
+msgid "Open the WooCommerce orders list to see the new column and filter."
+msgstr "Apri l'elenco ordini di WooCommerce per vedere la nuova colonna e il filtro."
+
+msgid "Optional: go to WooCommerce > Payment Column to customize the icons."
+msgstr "Facoltativo: vai in WooCommerce > Colonna pagamento per personalizzare le icone."
+
+msgid "Does it work with HPOS?"
+msgstr "Funziona con HPOS?"
+
+msgid "Yes. The plugin declares compatibility with High-Performance Order Storage and also works with legacy order storage."
+msgstr "Sì. Il plugin dichiara la compatibilità con High-Performance Order Storage e funziona anche con l'archiviazione ordini legacy."
+
+msgid "Why don't I see a payment method in the filter?"
+msgstr "Perché non vedo un metodo di pagamento nel filtro?"
+
+msgid "The filter lists every registered payment gateway, including disabled ones, so older orders can still be filtered."
+msgstr "Il filtro elenca tutti i gateway di pagamento registrati, anche quelli disabilitati, così puoi filtrare anche gli ordini meno recenti."
+
+msgid "The payment method column in the WooCommerce orders list"
+msgstr "La colonna del metodo di pagamento nell'elenco ordini di WooCommerce."
+
+msgid "Filter the orders list by payment method"
+msgstr "Filtra l'elenco ordini per metodo di pagamento."
+
+msgid "The settings page: customize the icon of each payment method"
+msgstr "La pagina delle impostazioni: personalizza l'icona di ogni metodo di pagamento."
+
+msgid "Version bump."
+msgstr "Aggiornamento di versione."
+
+msgid "New settings page layout with banner, panel and Eraclito branding."
+msgstr "Nuovo layout della pagina delle impostazioni, con banner, pannello e stile Eraclito."
+
+msgid "Interface strings are now in English, Italian translation included."
+msgstr "Le stringhe dell'interfaccia sono ora in inglese, con traduzione italiana inclusa."
+
+msgid "Verified compatibility with WordPress 7.1.5 and WooCommerce 11.3.1."
+msgstr "Verificata la compatibilità con WordPress 7.1.5 e WooCommerce 11.3.1."
+
+msgid "Added uninstall routine that removes the plugin settings."
+msgstr "Aggiunta la routine di disinstallazione che rimuove le impostazioni del plugin."
+
+msgid "Added icons, banner and screenshots for the plugin directory."
+msgstr "Aggiunti icone, banner e screenshot per la directory dei plugin."
+
+msgid "Verified compatibility with WordPress 7.1.4 and WooCommerce 11.2.1"
+msgstr "Verificata la compatibilità con WordPress 7.1.4 e WooCommerce 11.2.1."
+
+msgid "Fix: sorting by payment method (HPOS and legacy order storage)"
+msgstr "Correzione: ordinamento per metodo di pagamento (HPOS e archiviazione ordini legacy)."
+
+msgid "Fix: filter by payment method with HPOS"
+msgstr "Correzione: filtro per metodo di pagamento con HPOS."
+
+msgid "Fix: filter and settings now list disabled payment gateways too"
+msgstr "Correzione: filtro e impostazioni ora elencano anche i gateway di pagamento disabilitati."
+
+msgid "Fix: translation files (invalid .mo header, duplicated string)"
+msgstr "Correzione: file di traduzione (header del .mo non valido, stringa duplicata)."
+
+msgid "New: English (en_US) translation"
+msgstr "Novità: traduzione in inglese (en_US)."
+
+msgid "Minimum PHP version is now 7.4"
+msgstr "La versione minima di PHP è ora 7.4."
+
+msgid "Full HPOS support"
+msgstr "Supporto completo a HPOS."
+
+msgid "Settings page to customize icons"
+msgstr "Pagina delle impostazioni per personalizzare le icone."
+
+msgid "Translation system"
+msgstr "Sistema di traduzione."
+
+msgid "Code refactoring"
+msgstr "Refactoring del codice."
+
+msgid "Maintenance release."
+msgstr "Versione di manutenzione."
+
+msgid "New settings page layout and English interface strings (Italian translation included)."
+msgstr "Nuovo layout della pagina delle impostazioni e stringhe dell'interfaccia in inglese (traduzione italiana inclusa)."
+
+msgid "Fixes sorting and filtering by payment method with HPOS. Requires PHP 7.4 or higher."
+msgstr "Corregge ordinamento e filtro per metodo di pagamento con HPOS. Richiede PHP 7.4 o superiore."
