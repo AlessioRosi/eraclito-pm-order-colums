@@ -93,6 +93,9 @@ msgstr "Completata la traduzione italiana (aggiunte le stringhe mancanti)."
 msgid "Fixed links and name of the Pause Sales on Woo plugin in the readme."
 msgstr "Corretti link e nome del plugin Pause Sales on Woo nel readme."
 
+msgid "Verified compatibility with WordPress 7.2."
+msgstr "Verificata la compatibilità con WordPress 7.2."
+
 msgid "Version bump."
 msgstr "Aggiornamento di versione."
 
@@ -143,6 +146,9 @@ msgstr "Sistema di traduzione."
 
 msgid "Code refactoring"
 msgstr "Refactoring del codice."
+
+msgid "Compatibility update for WordPress 7.2."
+msgstr "Aggiornamento di compatibilità per WordPress 7.2."
 
 msgid "Translation and readme fixes."
 msgstr "Correzioni a traduzione e readme."

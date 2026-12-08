@@ -2,9 +2,9 @@
 Contributors: alessio.rosi
 Tags: woocommerce, orders, payment method, order column, hpos
 Requires at least: 5.0
-Tested up to: 7.1.5
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.1.2
+Stable tag: 3.1.3
 License: GPL2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -51,6 +51,9 @@ The filter lists every registered payment gateway, including disabled ones, so o
 
 == Changelog ==
 
+= 3.1.3 =
+* Verified compatibility with WordPress 7.2.
+
 = 3.1.2 =
 * Completed the Italian translation (missing strings added).
 * Fixed links and name of the Pause Sales on Woo plugin in the readme.
@@ -81,6 +84,9 @@ The filter lists every registered payment gateway, including disabled ones, so o
 * Code refactoring
 
 == Upgrade Notice ==
+
+= 3.1.3 =
+Compatibility update for WordPress 7.2.
 
 = 3.1.2 =
 Translation and readme fixes.

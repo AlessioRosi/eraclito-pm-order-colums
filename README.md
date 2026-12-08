@@ -17,7 +17,7 @@ Plugin WordPress per WooCommerce che aggiunge una colonna personalizzabile per v
 - WordPress 5.0 o superiore
 - WooCommerce 4.0 o superiore
 - PHP 7.4 o superiore
-- Testato fino a WordPress 7.1.5 e WooCommerce 11.3.1
+- Testato fino a WordPress 7.2 e WooCommerce 11.3.1
 
 ## Installazione
 
@@ -129,6 +129,9 @@ Per supporto e segnalazioni:
 - **Plugin URI**: https://www.eraclito.it/applicazioni-web/poste-delivery-business-integrazione-woocommerce/
 
 ## Changelog
+
+### 3.1.3 (2026-12-08)
+- ✅ Verificata compatibilità con WordPress 7.2
 
 ### 3.1.2 (2026-12-03)
 - 🌐 Traduzione italiana completata (stringhe mancanti)
