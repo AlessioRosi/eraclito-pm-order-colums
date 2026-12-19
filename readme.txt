@@ -24,6 +24,12 @@ Payment Method Order Column adds a column to the WooCommerce orders list in the 
 
 Requires WooCommerce 4.0 or higher. Tested with WooCommerce 11.4.1.
 
+= Video guides =
+
+Presentation and step-by-step video guides (in Italian): the column in the orders list, filter and sorting, custom icons.
+
+https://www.youtube.com/playlist?list=PLGThnrDfYthE
+
 = More plugins by Eraclito =
 
 * [Pause Sales on Woo](https://wordpress.org/plugins/pause-sales-on-woo/) - pause WooCommerce sales and show a custom banner message to your customers.
