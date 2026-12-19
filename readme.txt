@@ -34,6 +34,8 @@ https://www.youtube.com/playlist?list=PLGThnrDfYthE
 
 * [Pause Sales on Woo](https://wordpress.org/plugins/pause-sales-on-woo/) - pause WooCommerce sales and show a custom banner message to your customers.
 * [Eraclito Limit Product Quantity](https://wordpress.org/plugins/eraclito-limit-product-quantity/) - limit the maximum quantity of a product that can be purchased per order and warn customers when the limit is reached.
+* [Eraclito - Stampa Ordine PDF](https://wordpress.org/plugins/eraclito-stampa-ordine-pdf/) - download any WooCommerce order as a PDF, choosing which data to include and where the print buttons appear.
+* [Eraclito DMARC Compliance](https://wordpress.org/plugins/eraclito-dmarc-compliance/) - DKIM signing and SPF, DKIM and DMARC checks for outgoing emails.
 * [Woocommerce Poste Delivery Business PRO](https://www.eraclito.it/woocommerce-poste-delivery-business/) - integrate Poste Italiane Delivery Business shipping and tracking into WooCommerce.
 
 == Installation ==
