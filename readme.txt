@@ -36,7 +36,7 @@ https://www.youtube.com/watch?v=RiWM-DZQv8w&list=PLGThnrDfYthE
 * [Eraclito Limit Product Quantity](https://wordpress.org/plugins/eraclito-limit-product-quantity/) - limit the maximum quantity of a product that can be purchased per order and warn customers when the limit is reached.
 * [Eraclito - Stampa Ordine PDF](https://wordpress.org/plugins/eraclito-stampa-ordine-pdf/) - download any WooCommerce order as a PDF, choosing which data to include and where the print buttons appear.
 * [Eraclito DMARC Compliance](https://wordpress.org/plugins/eraclito-dmarc-compliance/) - DKIM signing and SPF, DKIM and DMARC checks for outgoing emails.
-* [Woocommerce Poste Delivery Business PRO](https://www.eraclito.it/woocommerce-poste-delivery-business/) - integrate Poste Italiane Delivery Business shipping and tracking into WooCommerce.
+* [Woo PDB per Poste Delivery Business](https://www.eraclito.it/woocommerce-poste-delivery-business/) - integrate Poste Italiane Delivery Business shipping and tracking into WooCommerce.
 
 == Installation ==
 1. Install the plugin from the WordPress plugin directory, or upload the plugin folder to `/wp-content/plugins/`.
