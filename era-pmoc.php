@@ -3,7 +3,7 @@
  * Plugin Name:       Payment Method Order Column
  * Plugin URI:        https://www.eraclito.it/applicazioni-web/poste-delivery-business-integrazione-woocommerce/
  * Description:       Adds a payment method column to the WooCommerce orders list, with filtering and sorting.
- * Version:           3.1.3
+ * Version:           3.1.4
  * Author:            Eraclito - Alessio Rosi
  * Author URI:        https://www.eraclito.it
  * License:           GPL2
@@ -13,7 +13,7 @@
  * Requires at least: 5.0
  * Requires PHP:      7.4
  * WC requires at least: 4.0
- * WC tested up to:   11.3.1
+ * WC tested up to:   11.4.1
  *
  * @package ER_Payment_Method_Order_Column
  */
@@ -24,7 +24,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Define plugin constants.
-define( 'ERPMOC_VERSION', '3.1.3' );
+define( 'ERPMOC_VERSION', '3.1.4' );
 define( 'ERPMOC_PLUGIN_FILE', __FILE__ );
 define( 'ERPMOC_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ERPMOC_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
@@ -144,6 +144,8 @@ class ER_Payment_Method_Order_Column {
 		// Make column sortable for both CPT and HPOS.
 		add_filter( 'manage_edit-shop_order_sortable_columns', array( $this, 'make_column_sortable' ), 10, 1 );
 		add_filter( 'manage_' . $this->screen_id . '_sortable_columns', array( $this, 'make_column_sortable' ), 10, 1 );
+		// HPOS list table validates the orderby argument against this list.
+		add_filter( 'woocommerce_shop_order_list_table_sortable_columns', array( $this, 'make_column_sortable' ), 10, 1 );
 	}
 
 	/**

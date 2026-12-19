@@ -4,7 +4,7 @@ Tags: woocommerce, orders, payment method, order column, hpos
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.1.3
+Stable tag: 3.1.4
 License: GPL2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -22,7 +22,7 @@ Payment Method Order Column adds a column to the WooCommerce orders list in the 
 * Compatible with High-Performance Order Storage (HPOS) and legacy order storage
 * English interface, Italian translation included
 
-Requires WooCommerce 4.0 or higher. Tested with WooCommerce 11.3.1.
+Requires WooCommerce 4.0 or higher. Tested with WooCommerce 11.4.1.
 
 = More plugins by Eraclito =
 
@@ -50,6 +50,10 @@ The filter lists every registered payment gateway, including disabled ones, so o
 3. The settings page: customize the icon of each payment method
 
 == Changelog ==
+
+= 3.1.4 =
+* Fix: sorting the orders list by payment method now works with HPOS.
+* Verified compatibility with WooCommerce 11.4.1.
 
 = 3.1.3 =
 * Verified compatibility with WordPress 7.2.
@@ -84,6 +88,9 @@ The filter lists every registered payment gateway, including disabled ones, so o
 * Code refactoring
 
 == Upgrade Notice ==
+
+= 3.1.4 =
+Fixes sorting by payment method with HPOS.
 
 = 3.1.3 =
 Compatibility update for WordPress 7.2.
