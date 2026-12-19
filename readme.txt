@@ -26,9 +26,9 @@ Requires WooCommerce 4.0 or higher. Tested with WooCommerce 11.4.1.
 
 = Video guides =
 
-Presentation and step-by-step video guides (in Italian): the column in the orders list, filter and sorting, custom icons.
+Presentation and step-by-step video guides (in Italian): the column in the orders list, filter and sorting, custom icons. Use the playlist button in the player to jump to a guide, or [open the full playlist on YouTube](https://www.youtube.com/playlist?list=PLGThnrDfYthE).
 
-https://www.youtube.com/playlist?list=PLGThnrDfYthE
+https://www.youtube.com/watch?v=RiWM-DZQv8w&list=PLGThnrDfYthE
 
 = More plugins by Eraclito =
 
